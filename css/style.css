@@ -1,0 +1,149 @@
+/* Simple Dwellora website styles */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    background: #F7F9FC;
+}
+
+header {
+    background: white;
+    padding: 12px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #dddddd;
+}
+
+.logo {
+    width: 190px;
+    height: auto;
+}
+
+nav a {
+    /*color: #102D46;*/
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: #eaf4fb;
+}
+
+.hero h1 {
+    color: #102D46;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.search {
+    margin: 25px auto 0;
+    max-width: 900px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input, select, button {
+    padding: 12px;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button {
+    background: #2696D6;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.section {
+    padding: 40px 6%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #102D46;
+}
+
+.properties {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.property {
+    background: white;
+    width: 280px;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.property img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.property a {
+    color: #1682c4;
+    font-weight: bold;
+}
+
+.why {
+    background: #eaf4fb;
+}
+
+.why p {
+    font-size: 17px;
+}
+
+.about, .contact {
+    background: white;
+}
+
+footer {
+    background: #102D46;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Make the page fit smaller screens */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .search {
+        flex-direction: column;
+    }
+
+    .search input, .search select, .search button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

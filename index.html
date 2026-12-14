@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dwellora - Find Your Space</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="images/Dwellora House Pin Logo.png" alt="Dwellora Logo" class="logo">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#properties">Explore Homes</a>
+            <a href="#about">About</a>
+            <a href="#login">Login</a>
+            <a href="#register">Register</a>
+        </nav>
+    </header>
+
+    <!-- Home section -->
+    <section id="home" class="hero">
+        <h1>FIND YOUR SPACE. LIVE YOUR WAY.</h1>
+        <p>Discover your perfect rental home.</p>
+
+        <div class="search">
+            <input type="text" id="location" placeholder="Enter location">
+            <select>
+                <option>Choose budget</option>
+                <option>Below ₹10,000</option>
+                <option>₹10,000 - ₹20,000</option>
+                <option>Above ₹20,000</option>
+            </select>
+            <select>
+                <option>Property type</option>
+                <option>Apartment</option>
+                <option>Independent house</option>
+                <option>Villa</option>
+            </select>
+            <button onclick="searchHomes()">SEARCH HOMES</button>
+        </div>
+    </section>
+
+    <!-- Properties section -->
+    <section id="properties" class="section">
+        <h2>EXPLORE PROPERTIES</h2>
+
+        <div class="properties">
+            <div class="property">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="House">
+                <h3>Beautiful Family House</h3>
+                <p>Rent: ₹12,000 / month</p>
+                <p>Location: Vijayawada</p>
+                <a href="#contact">View More</a>
+            </div>
+
+            <div class="property">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Apartment">
+                <h3>Modern Apartment</h3>
+                <p>Rent: ₹15,000 / month</p>
+                <p>Location: Hyderabad</p>
+                <a href="#contact">View More</a>
+            </div>
+
+            <div class="property">
+                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600" alt="Home interior">
+                <h3>Comfortable 2 BHK</h3>
+                <p>Rent: ₹10,000 / month</p>
+                <p>Location: Visakhapatnam</p>
+                <a href="#contact">View More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section why">
+        <h2>WHY CHOOSE DWELLORA?</h2>
+        <p>Simple Search &nbsp; | &nbsp; Verified Homes &nbsp; | &nbsp; Direct Owners</p>
+        <p>Property Videos &nbsp; | &nbsp; Easy Visits &nbsp; | &nbsp; Easy Renting</p>
+        <small>*Verification is a planned feature, not active in this sample website.</small>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="section about">
+        <h2>ABOUT US</h2>
+        <p>Making home renting simple and smart.</p>
+        <p>Dwellora helps people explore rental homes and connect with property owners.</p>
+    </section>
+
+    <!-- Contact and footer -->
+    <section id="contact" class="section contact">
+        <h2>CONTACT</h2>
+        <p>Email: hello@dwellora.example</p>
+        <p>Phone: 987654321 </p>
+    </section>
+
+    <footer>
+        <a href="#contact">Contact</a>
+        <a href="#about">Privacy Policy</a>
+        <a href="#about">Terms</a>
+        <p>© 2026 DWELLORA</p>
+    </footer>
+<script src="js/script.js"></script>
+</body>
+</html>
